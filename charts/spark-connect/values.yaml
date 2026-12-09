@@ -307,7 +307,7 @@ restart:
     repository: registry.k8s.io/kubectl
     # renovate: datasource=docker depName=registry.k8s.io/kubectl
     # -- kubectl image tag
-    tag: v1.37.2
+    tag: v1.37.4
     # -- kubectl image pull policy
     pullPolicy: IfNotPresent
   # -- Resources of the restart container
