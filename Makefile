@@ -14,7 +14,7 @@ UNITTEST_OS := $(if $(filter darwin,$(OS)),macos,$(OS))
 # renovate: datasource=github-releases depName=helm/helm
 HELM_VERSION ?= v4.3.3
 # renovate: datasource=github-releases depName=helm-unittest/helm-unittest
-HELM_UNITTEST_VERSION ?= v1.2.1
+HELM_UNITTEST_VERSION ?= v1.3.0
 # renovate: datasource=github-releases depName=kubernetes-sigs/kind
 KIND_VERSION ?= v0.33.0
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
