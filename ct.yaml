@@ -3,3 +3,5 @@ chart-dirs:
 target-branch: main
 validate-maintainers: false
 check-version-increment: true
+# tests/ and ci/ are not packaged (.helmignore), so a change there needs no chart version bump.
+use-helmignore: true
